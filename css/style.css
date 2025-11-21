@@ -1,0 +1,130 @@
+* {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+/*-------------------------------titulo---------------------------- */
+h1 {
+    color: #568484ff;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: lowercase;
+    letter-spacing: 3px;
+    font-size: 4.5rem;
+    height: auto;
+    margin: 0;
+}
+
+.main-tittle {
+    font-size: 6rem;
+    padding: 0;
+    margin: 0;
+}
+
+.header-container {
+    background-color: rgba(243, 243, 245, 1);
+    display: flex;
+    justify-content: center;
+    padding: 8px 20px;
+    margin: 32px 0px;
+}
+
+/*------------------------------base y fondo de la página-------------- */
+.main-container {
+    color: rgba(252, 247, 247, 1);
+    padding: 0px;
+    margin: 20px;
+    border-radius: 20px;
+    max-width: 12000px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* ----------------------------------cuerpo------------------------- */
+body {
+    margin: 0;
+    background-color: #184141;
+    line-height: 1.6;
+    color: rgba(236, 245, 245, 1);
+
+}
+
+/*------------------------------aspiradoras------------------------------- */
+.main-aspiradora {
+    color: rgba(246, 221, 186, 1);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.img-container-aspiradora {
+    margin-left: 36px;
+    border: groove;
+    width: 504px;
+    outline: 0px;
+    overflow:hidden;
+    height: 150px;
+
+}
+/* ------------------------------CELURARES----------------------------- */
+.main-celulares {
+    color: rgba(160, 149, 232, 1);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+
+.img-container-celulares {
+    margin-left: 36px;
+    border: groove;
+    width: 504px;
+    outline: 0px;
+    overflow: hidden;
+    height: 150px;
+}
+
+/* --------------------------------Consola-------------------------------- */
+.main-consolas {
+    color: rgba(75, 174, 227, 1);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.img-container-consolas {
+    margin-left: 36px;
+    border: groove;
+    width: 504px;
+    outline: 0px;
+    overflow: hidden;
+    height: 150px;
+}
+
+/*-----------------------home thetathers------------------  */
+.main-theathers {
+    color: antiquewhite;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+.img-container-theathers {
+    margin-left: 36px;
+        border: groove;
+        width: 504px;
+        outline: 0px;
+        overflow: hidden;
+        height: 150px;
+}
+
+/* -----------------------televisores-------------------- */
+.main-televisores {
+    color: rgb(118, 218, 218);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.img-container-televisores {
+    margin-left: 36px;
+        border: groove;
+        width: 504px;
+        outline: 0px;
+        overflow: hidden;
+        height: 150px;
+}
